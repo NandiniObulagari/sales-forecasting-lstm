@@ -1,0 +1,24 @@
+# Virtual environment
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model & scaler files
+*.pth
+*.pkl
+
+# Numpy arrays
+*.npy
+
+# Output files
+*.png
+*.txt
+
+# Processed datasets
+*_processed.csv
+*_engineered.csv
+
+# OS files
+.DS_Store
